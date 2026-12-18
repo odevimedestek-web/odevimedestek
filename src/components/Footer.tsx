@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { hizmetSayfalari } from "@/lib/hizmetler";
+import { INSTAGRAM_URL } from "@/lib/sosyal";
 
 export default function Footer() {
   return (
@@ -55,8 +56,8 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://www.linkedin.com/company/akademik-danismanlik-merkezi" target="_blank" rel="noopener noreferrer" className="hover:text-gold-400 transition-colors">
-                  LinkedIn
+                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="hover:text-gold-400 transition-colors">
+                  Instagram
                 </a>
               </li>
             </ul>

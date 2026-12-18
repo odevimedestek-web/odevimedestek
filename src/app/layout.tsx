@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import GoogleAds from "@/components/GoogleAds";
+import { INSTAGRAM_URL } from "@/lib/sosyal";
 
 const SITE_URL = "https://www.odevimedestek.com";
-const LINKEDIN_URL = "https://www.linkedin.com/company/akademik-danismanlik-merkezi";
 const DESCRIPTION =
   "Tez, makale, SPSS analizi, TÜBİTAK proje, bildiri, seminer ve sunum için akademik danışmanlık. Editörlük ve APA biçimlendirme. İlk görüşme ücretsiz.";
 
@@ -90,7 +90,7 @@ const jsonLd = [
       "Akademik editörlük",
       "APA",
     ],
-    sameAs: [LINKEDIN_URL],
+    sameAs: [INSTAGRAM_URL],
   },
 
 ];

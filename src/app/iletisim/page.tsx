@@ -1,10 +1,11 @@
 import Link from "next/link";
 import PolicyLayout from "@/components/PolicyLayout";
 import { pageMetadata } from "@/lib/seo";
+import { INSTAGRAM_AD, INSTAGRAM_URL } from "@/lib/sosyal";
 
 export const metadata = pageMetadata(
   "İletişim ve Ücretsiz Ön Görüşme",
-  "WhatsApp, telefon veya e-posta ile ulaşın: 0538 416 46 76 · odevimedestek@gmail.com. Ankara merkezli, Türkiye geneline online danışmanlık.",
+  "WhatsApp, Instagram veya e-posta ile ulaşın: 0538 416 46 76 · odevimedestek@gmail.com. Ankara merkezli, Türkiye geneline online danışmanlık.",
   "/iletisim",
 );
 
@@ -40,21 +41,17 @@ export default function Page() {
         İlk görüşme ücretsizdir. Çalışmanızın türünü ve hangi aşamada desteğe ihtiyaç duyduğunuzu kısaca yazmanız yeterli.
       </p>
       <div className="grid sm:grid-cols-2 gap-4">
-        <a href={waHref} target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-gold-400/60 p-5 no-underline hover:border-gold-300">
+        <a href={waHref} target="_blank" rel="noopener noreferrer" className="block sm:col-span-2 rounded-xl border border-gold-400/60 p-5 no-underline hover:border-gold-300">
           <span className="block text-white font-semibold">WhatsApp</span>
-          <span className="text-gold-300">0538 416 46 76</span>
-        </a>
-        <a href="tel:+905384164676" className="block rounded-xl border border-slate-600 p-5 no-underline hover:border-gold-300">
-          <span className="block text-white font-semibold">Telefon</span>
           <span className="text-gold-300">0538 416 46 76</span>
         </a>
         <a href="mailto:odevimedestek@gmail.com" className="block rounded-xl border border-slate-600 p-5 no-underline hover:border-gold-300">
           <span className="block text-white font-semibold">E-posta</span>
           <span className="text-gold-300 break-all">odevimedestek@gmail.com</span>
         </a>
-        <a href="https://www.linkedin.com/company/akademik-danismanlik-merkezi" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-slate-600 p-5 no-underline hover:border-gold-300">
-          <span className="block text-white font-semibold">LinkedIn</span>
-          <span className="text-gold-300">Akademik Danışmanlık Merkezi</span>
+        <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-slate-600 p-5 no-underline hover:border-gold-300">
+          <span className="block text-white font-semibold">Instagram</span>
+          <span className="text-gold-300">{INSTAGRAM_AD}</span>
         </a>
       </div>
       <p>Konum: Ankara, Türkiye. Görüşmeler online yapılır; Türkiye&apos;nin her yerinden başvurabilirsiniz.</p>

@@ -10,6 +10,7 @@ import ServiceConfidence from "@/components/ServiceConfidence";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import GuidePreview from "@/components/GuidePreview";
+import InstagramSection from "@/components/InstagramSection";
 import Footer from "@/components/Footer";
 import Chatbot from "@/components/Chatbot";
 
@@ -45,6 +46,7 @@ export default function Home() {
         <About />
         <ReportService />
         <GuidePreview />
+        <InstagramSection />
         <FAQ />
         <Contact />
       </main>

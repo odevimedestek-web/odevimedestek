@@ -87,7 +87,7 @@ function getReply(messages: Message[], userName?: string, selectedService?: stri
   }
 
   if (/hizmet|ne.*yapıyor|neler/.test(lastMsg)) {
-    return "Hizmetlerimiz:\n• SPSS ve veri analizi\n• Tez danışmanlığı (ön lisanstan doktoraya)\n• Makale danışmanlığı\n• Akademik editörlük\n• Kaynak gösterme ve APA\n• Sunum desteği\n\nLinkedIn sayfamız: https://www.linkedin.com/company/akademik-danismanlik-merkezi\n\nHangi konuda destek almak istiyorsunuz?";
+    return "Hizmetlerimiz:\n• SPSS ve veri analizi\n• Tez danışmanlığı (ön lisanstan doktoraya)\n• Makale danışmanlığı\n• Akademik editörlük\n• Kaynak gösterme ve APA\n• Sunum desteği\n\nInstagram hesabımız: https://www.instagram.com/adimadimakademiye_yolculuk\n\nHangi konuda destek almak istiyorsunuz?";
   }
 
 

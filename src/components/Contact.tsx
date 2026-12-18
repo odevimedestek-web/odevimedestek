@@ -1,4 +1,4 @@
-import { LINKEDIN_URL } from "./LinkedInSection";
+import { INSTAGRAM_URL } from "@/lib/sosyal";
 
 export default function Contact() {
   return <section id="iletisim" className="py-16 sm:py-24 bg-slate-50">
@@ -9,7 +9,7 @@ export default function Contact() {
           <p className="text-slate-600 mt-5 leading-relaxed">İlk mesajda konunuzu, çalışmanın aşamasını ve beklediğiniz tarihi belirtin. Hangi desteğin uygun olduğunu ön görüşmede netleşir.</p>
           <a href="https://wa.me/905384164676" target="_blank" rel="noopener noreferrer" className="inline-flex mt-7 bg-navy-900 text-white px-6 py-4 rounded-xl font-semibold hover:bg-navy-700">WhatsApp üzerinden görüşelim</a>
           <p className="mt-3 text-sm text-slate-600">0538 416 46 76 · İlk görüşme ücretsiz</p>
-          <div className="flex flex-wrap gap-x-6 gap-y-3 mt-6 text-sm"><a href="mailto:odevimedestek@gmail.com" className="text-navy-900 underline underline-offset-4 break-all">odevimedestek@gmail.com</a><a id="linkedin" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="text-navy-900 underline underline-offset-4">LinkedIn sayfamız ↗</a></div>
+          <div className="flex flex-wrap gap-x-6 gap-y-3 mt-6 text-sm"><a href="mailto:odevimedestek@gmail.com" className="text-navy-900 underline underline-offset-4 break-all">odevimedestek@gmail.com</a><a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="text-navy-900 underline underline-offset-4">Instagram hesabımız ↗</a></div>
         </div>
         <div className="bg-slate-50 rounded-xl p-6 sm:p-8">
           <h3 className="text-lg font-semibold text-navy-900">Görüşme öncesinde elinizin altında olsun</h3>

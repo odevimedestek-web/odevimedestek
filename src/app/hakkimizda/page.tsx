@@ -62,7 +62,7 @@ export default function Page() {
 
       <h2>Bize ulaşın</h2>
       <p>
-        Sorularınız için <Link href="/iletisim" className="text-gold-400 underline">iletişim sayfasından</Link> WhatsApp, telefon veya e-posta ile yazabilirsiniz. Paylaşımlarımızı <a href="https://www.linkedin.com/company/akademik-danismanlik-merkezi" target="_blank" rel="noopener noreferrer" className="text-gold-400 underline">LinkedIn sayfamızdan</a> takip edebilirsiniz.
+        Sorularınız için <Link href="/iletisim" className="text-gold-400 underline">iletişim sayfasından</Link> WhatsApp, Instagram veya e-posta ile yazabilirsiniz. Paylaşımlarımızı <a href="https://www.instagram.com/adimadimakademiye_yolculuk" target="_blank" rel="noopener noreferrer" className="text-gold-400 underline">Instagram hesabımızdan</a> takip edebilirsiniz.
       </p>
     </PolicyLayout>
   );
