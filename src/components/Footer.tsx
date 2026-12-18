@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import IletisimIkon from "@/components/IletisimIkon";
 import { hizmetSayfalari } from "@/lib/hizmetler";
 import { INSTAGRAM_URL } from "@/lib/sosyal";
 
@@ -46,17 +47,20 @@ export default function Footer() {
             <h4 className="font-semibold mb-5">İletişim</h4>
             <ul className="space-y-3 text-sm text-slate-400">
               <li>
-                <a href="https://wa.me/905384164676" target="_blank" rel="noopener noreferrer" className="hover:text-gold-400 transition-colors">
+                <a href="https://wa.me/905384164676" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 hover:text-gold-400 transition-colors">
+                  <IletisimIkon tur="whatsapp" />
                   WhatsApp: 0538 416 46 76
                 </a>
               </li>
               <li>
-                <a href="mailto:odevimedestek@gmail.com" className="hover:text-gold-400 transition-colors">
+                <a href="mailto:odevimedestek@gmail.com" className="inline-flex items-center gap-3 hover:text-gold-400 transition-colors">
+                  <IletisimIkon tur="eposta" />
                   odevimedestek@gmail.com
                 </a>
               </li>
               <li>
-                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="hover:text-gold-400 transition-colors">
+                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 hover:text-gold-400 transition-colors">
+                  <IletisimIkon tur="instagram" />
                   Instagram
                 </a>
               </li>
